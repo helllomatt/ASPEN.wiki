@@ -1,7 +1,7 @@
 # API Endpoints
 These are done in the `controller.php` file. More or less, a cheat sheet on how to do everything.
 
-```
+```php
 $api->add((new Endpoint([
         'to'     => 'get/', // localhost/api/v1/get/
         'method' => 'get'   // require method GET (forget this entirely to allow ANY)
