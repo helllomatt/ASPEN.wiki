@@ -14,7 +14,7 @@ You need to create an index file for your project. This will load your config fi
 
 `index.php`
 
-```
+```php
 <?php
 
 namespace ASPEN;
@@ -58,7 +58,7 @@ There's a required file for an API called `controller.php`. That does what you t
 
 `controller.php`
 
-```
+```php
 <?php
 
 use ASPEN\API;
