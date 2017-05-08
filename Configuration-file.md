@@ -2,7 +2,7 @@
 
 This is `config.json`. Save it wherever, somewhere out of web-accessible areas.
 
-```
+```json
 {
     "databases": {
         "sample": {
