@@ -17,6 +17,6 @@ This is `config.json`. Save it wherever, somewhere out of web-accessible areas.
 
 Accessing that information via PHP, after you've loaded your config file in `index.php`:
 
-```
+```php
 Config::getDBConfig('sample'); // returns databases.sample from the JSON
 ```
