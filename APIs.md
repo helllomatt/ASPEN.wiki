@@ -3,7 +3,7 @@ Base setup is only a few lines, just defining some stuff.
 
 __Note:__ Controller files must end in `controller.php` (e.g. `controller.php`, `v1.controller.php`, `v2.controller.php`). Anything ending in `controller.php` will be autoloaded.
 
-```
+```php
 <?php 
 
 use ASPEN\API;
@@ -21,7 +21,7 @@ The __version is important__. If you have an endpoint at `v1/endpoint` you can h
 # API Endpoints
 These are done in the `controller.php` file. More or less, a cheat sheet on how to do everything.
 
-```
+```php
 $api->add((new Endpoint([
         'to'     => 'get/', // localhost/api/v1/get/
         'method' => 'get'   // require method GET (forget this entirely to allow ANY)
@@ -38,7 +38,7 @@ $api->add((new Endpoint([
 ```
 
 ### URL with Variables
-```
+```php
 ...
     'to' => 'get/:id', // localhost/api/v1/get/1
 ...
@@ -48,7 +48,7 @@ $api->add((new Endpoint([
 ### PreRuns
 PreRuns are functions that you can define API-wide and ask them to be ran before the endpoint callback is ran. The point of this would be to avoid repetition on authentication functionality, or something along those sorts.
 
-```
+```php
 $api->addPreRun("authentication", function(Response $r, Connector $c) {
     // pseudo-code
     if ($authenticated) {
@@ -82,7 +82,7 @@ The response allows you to set up and provide data in a nice JSON response.
 # Complete Example
 Just an example of what a controller file might look like, using all of the available methods.
 
-```
+```php
 <?php
 
 use ASPEN\API;
