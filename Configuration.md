@@ -2,7 +2,7 @@
 
 This is `config.json`. Save it wherever, somewhere out of web-accessible areas.
 
-```json
+```js
 {
     "databases": {
         "sample": {
@@ -19,4 +19,9 @@ Accessing that information via PHP, after you've loaded your config file in `ind
 
 ```php
 Config::getDBConfig('sample'); // returns databases.sample from the JSON
+```
+
+# Config Options
+```js
+"respond-with-statistics": true // responds with execution time and memory usage.
 ```
