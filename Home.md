@@ -36,7 +36,7 @@ If you're using Apache, a `.htaccess` file is required for clean routing.
 
 `.htaccess`
 
-```
+```htaccess
 RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
